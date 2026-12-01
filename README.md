@@ -41,9 +41,10 @@ Visualize in Power BI.
 - brief/         short report (Spanish, with English summary)
 
 ## How to reproduce
-- Install R and the tidyverse package.
-- Download the files listed in data/data_log.csv into data/raw/. (files must be dowloaded from the official websited linked in the data sources section)
-- Run the scripts in scripts/ in order: 
+- Install R and the packages included in the script as well as any dependencies necessary for the package. 
+- Download the files listed in data/data_log.csv into data/raw/. (files must be downloaded from the official websites linked in the data sources section)
+- Change working directory
+- Run the scripts in scripts/ in order 
 
 ## Limitations
 - Relationships shown are descriptive and do not establish causation.
