@@ -6,8 +6,10 @@
 - 25 November 2026
 
 ## Summary
-Descriptive Data Analysis of Labour and Education Data for Disabled population in Chile based on the censuses from 2017 and 2024, as well as the CASEN survey.
+Descriptive Data Analysis of Labour and Education Data for people with disabilities in Chile based on the censuses from 2017 and 2024, as well as the CASEN survey.
+This project explores how disability is associated with education and labour market outcomes in Chile. It examines the size and characteristics of the population with disabilities, differences in school attendance, educational attainment, years of schooling, employment, unemployment, inactivity, and poverty, and how these patterns change across available survey years. The analysis is descriptive. It documents patterns and gaps across disability status and population groups and does not estimate causal effects.
 
+The analysis is descriptive.
 ## Questions
 1. Size and profile. How many people have a disability each year, and how does it vary by type of disability, age, sex, region and socioeconomic level?
 2. Education. How do school attendance, attainment and years of schooling differ by disability status, and how has the gap changed?
@@ -31,7 +33,7 @@ Analyze: [describe, e.g. descriptive comparison of periods, correlations, simple
 Visualize in Power BI.
 
 ## Repository structure
-- data/raw/      original downloads, never edited
+- data/raw/      original downloads, never edited 
 - data/clean/    cleaned and merged datasets
 - scripts/       R scripts, run in numbered order
 - outputs/       charts and the dashboard file
@@ -39,10 +41,12 @@ Visualize in Power BI.
 
 ## How to reproduce
 - Install R and the tidyverse package.
-- Download the files listed in data/data_log.csv into data/raw/.
+- Download the files listed in data/data_log.csv into data/raw/. (files must be dowloaded from the official websited linked in the data sources section)
 - Run the scripts in scripts/ in order: 
 
 ## Limitations
 - Relationships shown are descriptive and do not establish causation.
+- The surveys and censuses cited use different methodologies to measure questions about disability and income. 
 
+##Findings
 
