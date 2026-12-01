@@ -3,7 +3,7 @@
 - Andrea Martínez Rojas. [https://www.linkedin.com/in/andrea-mart%C3%ADnez-rojas-956b88113/]
 
 ## Last Edited
-- 25 November 2026
+- 01 December 2026
 
 ## Summary
 Descriptive Data Analysis of Labour and Education Data for people with disabilities in Chile based on the censuses from 2017 and 2024, as well as the CASEN survey.
